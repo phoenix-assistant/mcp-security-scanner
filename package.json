@@ -1,0 +1,64 @@
+{
+  "name": "@phoenixaihub/mcp-security-scanner",
+  "version": "0.1.0",
+  "description": "Security scanner for MCP servers — detect vulnerabilities, CVEs, and attack vectors",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "mcp-security-scanner": "dist/cli.js",
+    "mcpsec": "dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "lint": "eslint src/",
+    "prepublishOnly": "npm run build",
+    "start": "node dist/cli.js"
+  },
+  "keywords": [
+    "mcp",
+    "security",
+    "scanner",
+    "vulnerability",
+    "model-context-protocol",
+    "cve",
+    "sarif",
+    "ci-cd",
+    "devsecops"
+  ],
+  "author": "Phoenix Assistant <phoenixai.hub@gmail.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/phoenix-assistant/mcp-security-scanner.git"
+  },
+  "homepage": "https://github.com/phoenix-assistant/mcp-security-scanner",
+  "bugs": {
+    "url": "https://github.com/phoenix-assistant/mcp-security-scanner/issues"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "files": [
+    "dist/",
+    "cve-db/",
+    "README.md",
+    "LICENSE"
+  ],
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "chalk": "^5.3.0",
+    "commander": "^12.1.0",
+    "ora": "^8.1.0",
+    "table": "^6.8.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "eslint": "^9.0.0",
+    "typescript": "^5.6.0",
+    "vitest": "^2.1.0"
+  }
+}
